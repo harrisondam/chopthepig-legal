@@ -5,12 +5,10 @@ permalink: /terms/
 
 # Chop the Pig Terms of Service
 
-**DRAFT for review by a lawyer. This is not legal advice.**
+Effective date: December 26, 2026
+Version 3
 
-Effective date: October 22, 2026
-Version 1
-
-These terms are an agreement between you and Harrison Dam, the individual developer and publisher of Chop the Pig ("the game", "I", "me"). By installing or playing the game you agree to them. If you do not agree, do not play the game. The Privacy Policy explains how the game handles your information and is part of these terms.
+These terms are an agreement between you and Dam Good Games LLC, a Texas limited liability company and the developer and publisher of Chop the Pig ("the game"). Harrison Dam runs it alone, so these terms say "I" and "me". By installing or playing the game you agree to them. If you do not agree, do not play the game. The Privacy Policy explains how the game handles your information and is part of these terms.
 
 The store you got the game from (Steam, Google Play, the App Store, or another store) also has its own terms, which apply too. If these terms and a store's terms conflict on how you bought or got the game, the store's terms win.
 
@@ -41,7 +39,7 @@ Online play lets you play with other people, chat, send quick reactions, add fri
 - not cheat, collude with other players, or deliberately lose to change leaderboards;
 - not disrupt tables, for example by flooding chat or stalling on purpose.
 
-The game filters bad language in chat and limits how fast messages are sent. You can mute a player for the session, block a player so you never see their chat again, and report a player. Reports are saved on your device for now; when reports can be sent, I may review them, along with the reported chat, to enforce these rules.
+The game limits how fast messages are sent. It doesn't filter bad language in chat unless you turn on Clean language in Settings, which bleeps swearing on your own screen. You can mute a player for the session, block a player so you never see their chat again, and report a player. Reports are saved on your device for now; when reports can be sent, I may review them, along with the reported chat, to enforce these rules.
 
 Other players' messages are theirs, not mine. I do not check chat before it is shown and I am not responsible for what other players say, but I will act on reports I receive.
 
@@ -101,5 +99,5 @@ I may change these terms. I will update the effective date and the version, and 
 
 ## 11. Contact
 
-Harrison Dam
+Dam Good Games LLC (Harrison Dam, Managing Member)
 Email: playdamgoodgames@gmail.com
